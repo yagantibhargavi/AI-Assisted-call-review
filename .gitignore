@@ -1,0 +1,13 @@
+# Ignore environment files
+.env
+backend/.env
+
+# Python
+venv/
+__pycache__/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
