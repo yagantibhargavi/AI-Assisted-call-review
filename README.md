@@ -18,22 +18,22 @@ The backend receives a transcript and goal, calls the AI classifier, stores the 
 
 ## How I defined and structured outcomes
 I used a structured outcome object with:
-- `primary_outcome`
-- `confidence`
-- `reasoning`
+- primary_outcome
+- confidence
+- reasoning
 
 The main outcomes are:
-- `SUCCESS`
-- `REFUSED`
-- `PARTIAL`
+- SUCCESS
+- REFUSED
+- PARTIAL
 
 I store:
-- `system_outcome` for the AI prediction
-- `final_outcome` for the human-reviewed result
-- `requires_review` to decide whether the call stays in the pending queue
+- system_outcome   for the AI prediction
+-  final_outcome   for the human-reviewed result
+- requires_review  to decide whether the call stays in the pending queue
 
 ## How the system handles ambiguity and uncertainty
-Ambiguous calls are labeled as `PARTIAL` and assigned a lower confidence score. Examples include incomplete agreement, vague responses, or unresolved issues.
+Ambiguous calls are labeled as PARTIAL and assigned a lower confidence score. Examples include incomplete agreement, vague responses, or unresolved issues.
 
 Instead of auto-finalizing uncertain calls, the system keeps them in the pending review queue so a human can decide the final outcome.
 
@@ -68,7 +68,7 @@ The system would need improvement in:
 ## How to run locally
 
 ### Backend
-```bash
+
 cd backend
 python -m venv venv
 source venv/bin/activate
