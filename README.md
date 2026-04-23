@@ -80,6 +80,15 @@ cd frontend
 npm install
 npm run dev
 
+## Local Servers
+
+Once running locally, the application is available at:
+
+- **Backend API:** http://127.0.0.1:8000  
+- **API Docs (Swagger):** http://127.0.0.1:8000/docs  
+- **Frontend App:** http://localhost:5173  
+
+
 ## Create backend/.env with:
 GROQ_API_KEY=your_api_key_here
 
